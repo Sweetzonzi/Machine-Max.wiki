@@ -1,6 +1,6 @@
 # MachineMax Wiki
 
-## [🏠 首页](Home)
+## [🏠 首页](MachineMax Wiki)
 
 ### 🚀 快速上手
 - [1.1 认识 MachineMax](1-快速上手/1.1-认识MachineMax)
