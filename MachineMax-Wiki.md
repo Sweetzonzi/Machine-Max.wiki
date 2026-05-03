@@ -1,4 +1,4 @@
-# MachineMax Wiki 首页
+
 
 > **MachineMax** 是一个 Minecraft NeoForge 载具模组，提供高自由度、数据驱动的车辆组装与驾驶体验。
 
